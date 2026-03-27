@@ -1,0 +1,26 @@
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+=== Starting Seeding Stage: DETAILS ===
+
+Database connection established.
+Initializing caches...
+Caches loaded. Formats: 21, Statuses: 4, Types: 24, Subtypes: 339, Keywords: 311
+Progress (details): Scanned 2500, Processed/Upserted 2500, Errors 0
+Progress (details): Scanned 5000, Processed/Upserted 5000, Errors 0
+Progress (details): Scanned 7500, Processed/Upserted 7500, Errors 0
+Progress (details): Scanned 10000, Processed/Upserted 10000, Errors 0
+Progress (details): Scanned 12500, Processed/Upserted 12500, Errors 0
+Progress (details): Scanned 15000, Processed/Upserted 15000, Errors 0
+Progress (details): Scanned 17500, Processed/Upserted 17500, Errors 0
+Progress (details): Scanned 20000, Processed/Upserted 20000, Errors 0
+Progress (details): Scanned 22500, Processed/Upserted 22500, Errors 0
+Progress (details): Scanned 25000, Processed/Upserted 25000, Errors 0
+Progress (details): Scanned 27500, Processed/Upserted 27500, Errors 0
+Progress (details): Scanned 30000, Processed/Upserted 30000, Errors 0
+Progress (details): Scanned 32500, Processed/Upserted 32500, Errors 0
+Progress (details): Scanned 35000, Processed/Upserted 35000, Errors 0
+Progress (details): Scanned 37500, Processed/Upserted 37500, Errors 0
+Progress (details): Scanned 40000, Processed/Upserted 40000, Errors 0
+Progress (details): Scanned 42500, Processed/Upserted 42500, Errors 0
+Progress (details): Scanned 45000, Processed/Upserted 45000, Errors 0
+Progress (details): Scanned 47500, Processed/Upserted 47500, Errors 0

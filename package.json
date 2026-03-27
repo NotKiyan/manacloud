@@ -1,0 +1,14 @@
+{
+  "name": "mana-nexus",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "20.x",
+    "npm": "10.x"
+  },
+  "scripts": {
+    "postinstall": "cd frontend && npm install --include=dev && cd ../server && npm install --include=dev",
+    "build": "cd frontend && npm run build && cd ../server && npm run build",
+    "start": "cd server && node dist/index.js"
+  }
+}

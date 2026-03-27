@@ -1,0 +1,11 @@
+[dotenv@17.2.3] injecting env (8) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+=== Starting Seeding Stage: DETAILS ===
+
+Database connection established.
+Initializing caches...
+Caches loaded. Statuses: 4, Types: 49, Subtypes: 637, Keywords: 732
+
+=== Stage Complete: DETAILS ===
+Total Objects Scanned: 112036
+Processed: 36670

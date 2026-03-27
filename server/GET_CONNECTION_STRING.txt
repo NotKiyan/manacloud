@@ -1,0 +1,78 @@
+╔═══════════════════════════════════════════════════════════════╗
+║     HOW TO GET COSMOS DB CONNECTION STRING                    ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Step-by-Step Instructions:
+═══════════════════════════════════════════════════════════════
+
+1. Go to Azure Portal
+   🌐 https://portal.azure.com
+
+2. Find your Cosmos DB
+   • Click on "All resources" or search bar at top
+   • Type: "mana-nexus-cosmos"
+   • Click on "mana-nexus-cosmos" resource
+
+3. Get Connection String
+   • In the left sidebar, look for "Settings" section
+   • Click on "Connection String" or "Keys"
+   
+4. Copy PRIMARY CONNECTION STRING
+   • You'll see several connection strings
+   • Copy the one labeled "PRIMARY CONNECTION STRING"
+   • It will look like this:
+   
+   mongodb://mana-nexus-cosmos:XXXXXXXXXXXXXXXX@mana-nexus-cosmos.mongo.cosmos.azure.com:10255/?ssl=true&replicaSet=globaldb&retrywrites=false&maxIdleTimeMS=120000&appName=@mana-nexus-cosmos@
+
+5. Update Migration Script
+   • Open: server/migrate-mongo-to-azure.ts
+   • Find line 12: const AZURE_MONGO_URI = ...
+   • Replace with your copied connection string
+   • Save the file
+
+═══════════════════════════════════════════════════════════════
+
+Visual Guide:
+═══════════════════════════════════════════════════════════════
+
+Azure Portal Dashboard
+    ↓
+Search "mana-nexus-cosmos"
+    ↓
+Click on the Cosmos DB resource
+    ↓
+Left sidebar → Settings → "Connection String"
+    ↓
+Copy "PRIMARY CONNECTION STRING"
+    ↓
+Paste into migrate-mongo-to-azure.ts (line 12)
+
+═══════════════════════════════════════════════════════════════
+
+⚠️  SECURITY NOTE:
+• Never commit this connection string to Git
+• Keep it secure - it has full database access
+• Treat it like a password
+
+═══════════════════════════════════════════════════════════════
+
+Quick Test (Optional):
+═══════════════════════════════════════════════════════════════
+
+After updating the script, test the connection:
+
+cd server
+npx tsx -e "
+import mongoose from 'mongoose';
+const uri = 'YOUR_CONNECTION_STRING_HERE';
+mongoose.connect(uri)
+  .then(() => console.log('✅ Connected!'))
+  .catch(err => console.error('❌ Failed:', err));
+"
+
+═══════════════════════════════════════════════════════════════
+
+Once you have the connection string, let me know and I'll help
+you update the script and run the migration!
+
+═══════════════════════════════════════════════════════════════

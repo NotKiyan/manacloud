@@ -1,0 +1,109 @@
+╔═══════════════════════════════════════════════════════════════╗
+║         MANA NEXUS - AZURE DATABASE MIGRATION                 ║
+║                    Quick Reference                            ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📋 BEFORE YOU START
+═══════════════════════════════════════════════════════════════
+
+1. ✅ Create Azure PostgreSQL Database
+   - Server: mana-nexus-db.postgres.database.azure.com
+   - Database: MTGupdated
+   - Already configured: ✅
+
+2. ✅ Create Azure Cosmos DB (MongoDB API)
+   - Account: mana-nexus-cosmos
+   - Get connection string from Azure Portal
+
+3. ⚠️  UPDATE CONNECTION STRING
+   - Edit: migrate-mongo-to-azure.ts (line 12)
+   - Replace AZURE_MONGO_URI with your Cosmos DB string
+
+═══════════════════════════════════════════════════════════════
+
+🚀 MIGRATION STEPS
+═══════════════════════════════════════════════════════════════
+
+Option A: Automatic (Recommended)
+─────────────────────────────────
+cd server
+./migrate-all-to-azure.sh
+
+Option B: Manual
+────────────────
+cd server
+
+# Step 1: Export local data
+npx tsx export-local-data.ts
+
+# Step 2: Migrate PostgreSQL
+npx tsx migrate-postgres-to-azure.ts
+
+# Step 3: Migrate MongoDB (update connection string first!)
+npx tsx migrate-mongo-to-azure.ts
+
+═══════════════════════════════════════════════════════════════
+
+📦 WHAT GETS MIGRATED
+═══════════════════════════════════════════════════════════════
+
+PostgreSQL → Azure PostgreSQL:
+  • 500 cards (for testing/demo)
+  • All sets (full list)
+  • Lookup tables (colors, keywords, formats, etc.) - FULL
+  • Editions (for the 500 cards)
+  • Card faces & color identities (for the 500 cards)
+  • Legalities (for the 500 cards)
+
+MongoDB → Azure Cosmos DB:
+  • User accounts (with hashed passwords)
+  • Decks
+  • Notifications
+  • Activity logs
+
+═══════════════════════════════════════════════════════════════
+
+🔍 VERIFICATION
+═══════════════════════════════════════════════════════════════
+
+Scripts will show counts after completion:
+  ✅ Cards: XXXXX
+  ✅ Sets: XXX
+  ✅ Users: XXX
+  ✅ Decks: XXX
+
+═══════════════════════════════════════════════════════════════
+
+⚠️  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+PostgreSQL Issues:
+  • Enable "Allow Azure services" in Networking
+  • Add your IP to firewall rules
+
+MongoDB Issues:
+  • Update AZURE_MONGO_URI in migrate-mongo-to-azure.ts
+  • Enable "All networks" in Cosmos DB Networking
+
+═══════════════════════════════════════════════════════════════
+
+📝 NEXT STEPS AFTER MIGRATION
+═══════════════════════════════════════════════════════════════
+
+1. Update Azure App Service environment variables:
+   DB_HOST=mana-nexus-db.postgres.database.azure.com
+   DB_PORT=5432
+   DB_NAME=MTGupdated
+   DB_USER=mikirog
+   DB_PASSWORD=YOUR_PASSWORD_HERE
+   MONGO_URI=<your-cosmos-connection-string>
+
+2. Deploy to Azure App Service
+
+3. Test the application
+
+═══════════════════════════════════════════════════════════════
+
+For detailed instructions, see: MIGRATION_README.md
+
+═══════════════════════════════════════════════════════════════

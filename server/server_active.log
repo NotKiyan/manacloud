@@ -1,0 +1,78 @@
+[dotenv@17.2.3] injecting env (8) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+Starting server... (v2.1 - Persistence Fixed)
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+Connecting to MongoDB...
+MongoDB Connected: ac-4kdvedr-shard-00-00.nisuetb.mongodb.net
+PostgreSQL Connected
+Server running on port 3000
+Serving static assets from /home/charan/Repos/mana bHealth check hit
+Protect middleware hit: No auth header
+Protect middleware hit: No auth header
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+User lookup complete: notkiyan
+PUT /api/user/search-preferences for user 697aeebfa7294faf3570f4a8
+Body: {
+  defaultColors: [],
+  defaultRarity: '',
+  resultsPerPage: 20,
+  showFoilOnly: false,
+  preferredLanguage: 'en'
+}
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+User lookup complete: notkiyan
+PUT /api/user/preferences for user 697aeebfa7294faf3570f4a8
+Body: { theme: 'dark', defaultFormat: 'Standard', cardDisplayMode: 'list' }
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+User lookup complete: notkiyan
+User lookup complete: notkiyan
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+User lookup complete: notkiyan
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+User lookup complete: notkiyan
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+Protect middleware hit: Auth header present
+Token found, verifying...
+Token verified, looking up user: 697aeebfa7294faf3570f4a8
+User lookup complete: notkiyan
+User lookup complete: notkiyan
+User lookup complete: notkiyan
+User lookup complete: notkiyan
+User lookup complete: notkiyan
+User lookup complete: notkiyan
+User lookup complete: notkiyan
+User lookup complete: notkiyan
